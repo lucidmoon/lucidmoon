@@ -8,8 +8,6 @@
 
 ![](https://streak-stats.demolab.com/?user=lucidmoon&theme=dark&hide_border=false)<br/>
 
-![](https://github-readme-stats.shion.dev/api?username=lucidmoon&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-
 ---
 [![](https://komarev.com/ghpvc/?username=lucidmoon&icon=6&color=7)](https://visitcount.itsvg.in)
 
