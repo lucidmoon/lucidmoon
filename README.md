@@ -6,7 +6,7 @@
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=lucidmoon&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-![](https://streak-stats.demolab.com/?user=lucidmoon&theme=dark&hide_border=false)<br/>
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=lucidmoon&theme=dark)](https://git.io/streak-stats)
 
 ---
 [![](https://komarev.com/ghpvc/?username=lucidmoon&icon=6&color=7)](https://visitcount.itsvg.in)
